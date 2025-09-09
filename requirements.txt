@@ -1,3 +1,9 @@
 # Dummy requirements file to trigger the package pipeline
 # The backend requirements file is located in src/backend/requirements.txt
 #
+Django>=4.0,<5.0
+gunicorn
+psycopg2-binary
+djangorestframework
+django-filter
+django-cors-headers
